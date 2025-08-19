@@ -1,6 +1,6 @@
 # TestUnitariosV1.0JUnit
 
-ava Utility Class - JUnit 5 Tests
+Java Utility Class - JUnit 5 Tests
 This project contains a comprehensive test suite using JUnit 5 to validate the functionality of a utility class named Example.java. The tests cover a variety of common helper methods, ensuring they behave as expected under different conditions, including valid inputs, edge cases, and invalid inputs that should throw exceptions.
 
 Features Tested 🧪
